@@ -6,7 +6,7 @@ gem "rails",           "8.1.4.1"
 gem "sprockets-rails", "3.5.2"
 
 group :development, :test do
-  gem "rspec-rails", "8.0.4"
+  gem "rspec-rails", "8.1.0"
   gem "webrick",     "1.9.2"
 end
 
@@ -17,5 +17,5 @@ end
 group :test do
   gem "capybara",           "3.40.0"
   gem "pusher-fake",        "6.1.0"
-  gem "selenium-webdriver", "4.52.0"
+  gem "selenium-webdriver", "4.54.0"
 end
